@@ -23,7 +23,7 @@
     style="width: 100%; height: auto; display: block;"
   />
   <div style="margin-top: 0.75em; font-size: 0.9em; color: #555;">
-    <em>An Nkore &amp; Soga walk into a bar&nbsp;…</em>
+    <em><a href="https://eplnm.github.io/nkore-soga-bar/">An Nkore &amp; Soga walk into a bar&nbsp;…</a></em>
   </div>
 </div>
 
